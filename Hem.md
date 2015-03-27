@@ -9,3 +9,4 @@
  * Områden kan besvärjas genom att man sätter upp parafernalia i vissa mönster och eventuellt aktiverar dem med ritualer.
  * Ritualer kan också användas för att besvärja varelser.
  * Magiska områden kan också finnas "från början", utan att spelaren behöver skapa dem.
+ * Man kan smyga och gömma sig för att inte påverka varelser.
