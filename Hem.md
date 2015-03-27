@@ -1,5 +1,5 @@
-Episod där hörseln är försvunnen (kan inte förstå vad folk säger, kan inte handla med folk, eller upptäcka omgivningen med hörseln)
-Episod där synen är försvunnen (endast hörseln kan användas för att "se" omgivningen)
+ * Episod där hörseln är försvunnen (kan inte förstå vad folk säger, kan inte handla med folk, eller upptäcka omgivningen med hörseln)
+ * Episod där synen är försvunnen (endast hörseln kan användas för att "se" omgivningen)
 Episod där en varelse rider på huvudpersonens rygg (rollpersonen kan styra sig själv, men varelsen skadar rollpersonen och kan i slutändan döda denne om denne inte gör som varelsen vill)
 Rollpersonen kan tämja vissa vilddjur och rida på dessa, men riddjuret styr sig själv och huvudpersonen kan bara visa vad denne vill (och straffa eller belöna) för att göra riddjuret mer tränat
 Sikten är begränsad och huvudkaraktären har ett synfält i detta
